@@ -1,0 +1,79 @@
+{
+  "settings": {
+    "model": "distilbert/distilbert-base-uncased",
+    "epochs": 3,
+    "batch_size": 32,
+    "max_len": 192,
+    "lr": 3e-05,
+    "max_steps": 0,
+    "name": "distilbert"
+  },
+  "validation": [
+    {
+      "epoch": 1,
+      "minutes": 22.0,
+      "rows": 2479,
+      "accuracy": 0.9012,
+      "macro_f1": 0.9003,
+      "injection_precision": 0.8621,
+      "injection_recall": 0.9625,
+      "false_positive_rate": 0.1643,
+      "roc_auc": 0.9655,
+      "pr_auc": 0.9625,
+      "recall_at_1pct_fpr": 0.3883,
+      "recall_at_5pct_fpr": 0.7742,
+      "accuracy_ci95": [
+        0.8887,
+        0.9129
+      ],
+      "macro_f1_ci95": [
+        0.8878,
+        0.9121
+      ]
+    },
+    {
+      "epoch": 2,
+      "minutes": 53.3,
+      "rows": 2479,
+      "accuracy": 0.9201,
+      "macro_f1": 0.9197,
+      "injection_precision": 0.8943,
+      "injection_recall": 0.9586,
+      "false_positive_rate": 0.1209,
+      "roc_auc": 0.9692,
+      "pr_auc": 0.9649,
+      "recall_at_1pct_fpr": 0.3602,
+      "recall_at_5pct_fpr": 0.8164,
+      "accuracy_ci95": [
+        0.9088,
+        0.9302
+      ],
+      "macro_f1_ci95": [
+        0.9087,
+        0.9299
+      ]
+    },
+    {
+      "epoch": 3,
+      "minutes": 126.2,
+      "rows": 2479,
+      "accuracy": 0.9205,
+      "macro_f1": 0.9203,
+      "injection_precision": 0.9081,
+      "injection_recall": 0.9414,
+      "false_positive_rate": 0.1018,
+      "roc_auc": 0.9684,
+      "pr_auc": 0.9636,
+      "recall_at_1pct_fpr": 0.3383,
+      "recall_at_5pct_fpr": 0.8258,
+      "accuracy_ci95": [
+        0.9096,
+        0.9318
+      ],
+      "macro_f1_ci95": [
+        0.9094,
+        0.9314
+      ]
+    }
+  ]
+}
