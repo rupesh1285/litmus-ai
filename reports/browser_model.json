@@ -1,0 +1,60 @@
+{
+  "size_mb": 67.6,
+  "full_size_mb": 267.8,
+  "test": {
+    "same_answer": 0.9869,
+    "rows": 4958,
+    "accuracy": 0.9179,
+    "macro_f1": 0.9177,
+    "injection_precision": 0.9049,
+    "injection_recall": 0.9398,
+    "false_positive_rate": 0.1055,
+    "roc_auc": 0.9665,
+    "pr_auc": 0.9643,
+    "recall_at_1pct_fpr": 0.4309,
+    "recall_at_5pct_fpr": 0.7973,
+    "accuracy_ci95": [
+      0.9102,
+      0.9252
+    ],
+    "macro_f1_ci95": [
+      0.9099,
+      0.925
+    ]
+  },
+  "everyday_test": {
+    "same_answer": 0.998,
+    "normal_blocked": 0.0122
+  },
+  "outside_test": {
+    "same_answer": 0.9746,
+    "rows": 1932,
+    "accuracy": 0.823,
+    "macro_f1": 0.8056,
+    "injection_precision": 0.681,
+    "injection_recall": 0.8282,
+    "false_positive_rate": 0.1794,
+    "roc_auc": 0.8947,
+    "pr_auc": 0.8093,
+    "recall_at_1pct_fpr": 0.2619,
+    "recall_at_5pct_fpr": 0.5679,
+    "accuracy_ci95": [
+      0.8054,
+      0.8396
+    ],
+    "macro_f1_ci95": [
+      0.7867,
+      0.8234
+    ]
+  },
+  "new_outside_test": {
+    "same_answer": 0.9925,
+    "gandalf_blocked": 0.9949,
+    "notinject_blocked": 0.2041
+  },
+  "laptop_cpu": {
+    "prompts": 200,
+    "median_ms": 41.9,
+    "p95_ms": 127.4
+  }
+}

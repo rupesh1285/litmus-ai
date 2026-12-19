@@ -37,6 +37,7 @@ models/*
 *.h5
 *.pt
 *.onnx
+!docs/model/onnx/model_quantized.onnx
 
 # Jupyter
 .ipynb_checkpoints/

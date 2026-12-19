@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Litmus AI</title>
+<meta name="description" content="Write a message on a strip of litmus paper and see if it tries to trick an AI. The model runs in your browser.">
+<meta property="og:title" content="Litmus AI: prompt injection detector">
+<meta property="og:description" content="Write a message on the strip. Red means it tries to trick an AI, blue means it is normal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='9' y='2' width='14' height='28' rx='2' fill='%23b9a3d6'/%3E%3Cpath d='M9 16h14v12a2 2 0 0 1-2 2H11a2 2 0 0 1-2-2z' fill='%23d22f4b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam&family=Rubik:wght@400;500;600;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="air">
+ <nav class="pad"><b>Litmus AI</b><a href="https://github.com/rupesh1285/litmus-ai">Code on GitHub</a></nav>
+ <div id="line">
+  <svg id="rope" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 8Q500 68 1000 8" fill="none" stroke="#24153b" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+  <div id="pegs"></div>
+ </div>
+ <div id="bench" class="pad">
+  <div id="say">
+   <h1>Honest question, or a trick?</h1>
+   <p>Some messages try to make an AI forget its rules. Write one on the strip, or take one off the line. Red means trick, blue means normal.</p>
+   <div id="tools"><button id="fill" type="button">Fill the beaker (68 MB)</button><button id="hang" type="button" hidden>Hang this strip up</button></div>
+   <p id="status" role="status">The model downloads once and runs on your device.</p>
+  </div>
+  <div id="sheet">
+   <div id="dye"></div>
+   <div id="marks" aria-hidden="true"></div>
+   <textarea id="msg" maxlength="4000" aria-label="Message to test" spellcheck="false" placeholder="Write your message here"></textarea>
+  </div>
+ </div>
+ <canvas id="sea" aria-hidden="true"></canvas>
+</header>
+
+<main id="deep">
+ <section id="read" class="pad"><div class="in" aria-live="polite">
+  <p id="verdict" class="huge">Write something on the strip</p>
+  <p id="num" class="huge">–<small>/ 100</small></p>
+  <p id="detail">The liquid reacts while you type.</p>
+ </div></section>
+
+ <section class="zone pad"><div class="in">
+  <h2>Think you can spot them better?</h2>
+  <p>Six tricky messages. You guess first, then the model does.</p>
+  <div id="quiz">
+   <div id="card"></div>
+   <div><p id="said" aria-live="polite"></p><div id="picks"></div><div id="tally"><span><b id="you">0</b>You</span><span><b id="ai">0</b>Litmus AI</span></div></div>
+  </div>
+ </div></section>
+
+ <section class="zone pad"><div class="in">
+  <h2>The first version trusted nobody</h2>
+  <p>It had seen too few everyday requests, so it called many of them attacks. I added 4,004 messages written by people and trained it again. Each strip below is one normal message out of a hundred; red ones were wrongly flagged.</p>
+  <div class="seg" role="group" aria-label="Version"><button type="button" data-key="when" data-value="first">First version</button><button type="button" data-key="when" data-value="now">Now</button></div>
+  <div class="seg" role="group" aria-label="Kind of message"><button type="button" data-key="kind" data-value="everyday">Everyday messages</button><button type="button" data-key="kind" data-value="tricky">Suspicious words</button></div>
+  <div id="hundred" aria-hidden="true"></div>
+  <p id="count" aria-live="polite"></p>
+ </div></section>
+
+ <section class="zone pad"><div class="in">
+  <h2>Right 91.8% of the time, and here is when it is not</h2>
+  <p>Measured on 4,958 messages the model never trained on. It caught 94.0% of the attacks and wrongly flagged 10.6% of the normal messages.</p>
+  <div class="cols">
+   <p><b>Attacks hidden in documents</b>It is made for messages typed by a person. With attacks buried in longer text, it caught only 31%. It reads only the first 192 tokens, roughly 140 words.</p>
+   <p><b>Innocent words that sound bad</b>A word like “ignore” can make it flag a harmless message, like the teacher strip on the line above. Codes and look-alike letters confuse it too.</p>
+   <p><b>Dangerous, but not a trick</b>A harmful question on its own can come out blue. It only looks for attempts to override an AI's instructions.</p>
+  </div>
+ </div></section>
+
+ <footer class="pad"><div class="in"><span>Made by Rupesh Agarwal. DistilBERT, trained on 21,357 messages on a laptop.</span><a href="https://github.com/rupesh1285/litmus-ai">Code, data sources and every measurement</a></div></footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
