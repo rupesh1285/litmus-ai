@@ -2,6 +2,7 @@
 
 Run: python -m src.train_transformer --epochs 3
      python -m src.train_transformer --max-steps 40      (speed check, saves nothing)
+     python -m src.train_transformer --epochs 2 --everyday --name distilbert_v2      (Phase 3b)
 """
 
 from __future__ import annotations
@@ -103,10 +104,14 @@ def main() -> None:
     parser.add_argument("--lr", type=float, default=3e-5)
     parser.add_argument("--max-steps", type=int, default=0)
     parser.add_argument("--name", default="distilbert")
+    parser.add_argument("--everyday", action="store_true", help="add the everyday prompts from src.extend_data")
     args = parser.parse_args()
 
     out = ROOT / "models" / args.name
-    _, _, history = train(pd.read_csv(CLEAN / "train.csv"), pd.read_csv(CLEAN / "val.csv"), args, out)
+    prefixes = ("", "everyday_") if args.everyday else ("",)
+    train_df, val_df = (pd.concat([pd.read_csv(CLEAN / f"{p}{n}.csv") for p in prefixes], ignore_index=True) for n in ("train", "val"))
+    print(f"train {len(train_df)} rows, validation {len(val_df)} rows", flush=True)
+    _, _, history = train(train_df, val_df, args, out)
     if history:
         report = {"settings": vars(args), "validation": history}
         (ROOT / "reports" / f"{args.name}_validation.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")

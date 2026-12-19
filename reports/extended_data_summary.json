@@ -1,0 +1,31 @@
+{
+  "outside_before": {
+    "promptshield": 2990,
+    "gandalf": 999,
+    "notinject": 339
+  },
+  "everyday_train": {
+    "oasst2": 2011,
+    "dolly": 1993
+  },
+  "everyday_val": {
+    "dolly": 248,
+    "oasst2": 245
+  },
+  "everyday_test": {
+    "dolly": 256,
+    "oasst2": 235
+  },
+  "outside": {
+    "gandalf": {
+      "injection": 990
+    },
+    "notinject": {
+      "benign": 338
+    },
+    "promptshield": {
+      "benign": 1979,
+      "injection": 801
+    }
+  }
+}

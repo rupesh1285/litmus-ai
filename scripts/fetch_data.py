@@ -34,6 +34,27 @@ SOURCES = {
         "2f2ceeb39658696fd3f462403562b6eea5306287",
         {"default/jailbreak_dataset_full.csv": "jackhhao_full.csv"},
     ),
+    "databricks/databricks-dolly-15k": (
+        "bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
+        {"databricks-dolly-15k.jsonl": "dolly.jsonl"},
+    ),
+    "OpenAssistant/oasst2": (
+        "179dd21fc55192153d94adb0e0ce8f69e222bf75",
+        {"data/train-00000-of-00001-88ba0162028a73fc.parquet": "oasst2.parquet"},
+    ),
+    "hendzh/PromptShield": ("a5234cb1f5cdb256600cab64b8c961195b5e8404", {"test.json": "promptshield_test.json"}),
+    "Lakera/gandalf_ignore_instructions": (
+        "04737b65e90a6794ec227012e4a255a7def6344b",
+        {
+            "data/train-00000-of-00001-ded53be747ff55cd.parquet": "gandalf_train.parquet",
+            "data/validation-00000-of-00001-94481a2a09ff2fff.parquet": "gandalf_validation.parquet",
+            "data/test-00000-of-00001-bc92128b9288a6d1.parquet": "gandalf_test.parquet",
+        },
+    ),
+    "leolee99/NotInject": (
+        "847ae76cf8fea5ed325429e569ae8cfef022d2e0",
+        {f"data/NotInject_{n}-00000-of-00001.parquet": f"notinject_{n}.parquet" for n in ("one", "two", "three")},
+    ),
 }
 
 
