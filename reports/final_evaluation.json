@@ -1,0 +1,352 @@
+{
+  "thresholds": {
+    "default": 0.5,
+    "strict": {
+      "TF-IDF": 0.7597405699058213,
+      "DistilBERT": 0.856230617569519
+    }
+  },
+  "test": {
+    "TF-IDF": {
+      "default": {
+        "rows": 4958,
+        "accuracy": 0.8945,
+        "macro_f1": 0.8941,
+        "injection_precision": 0.8785,
+        "injection_recall": 0.9234,
+        "false_positive_rate": 0.1364,
+        "roc_auc": 0.9495,
+        "pr_auc": 0.9357,
+        "recall_at_1pct_fpr": 0.2398,
+        "recall_at_5pct_fpr": 0.7023,
+        "accuracy_ci95": [
+          0.8858,
+          0.9032
+        ],
+        "macro_f1_ci95": [
+          0.8854,
+          0.9028
+        ]
+      },
+      "strict": {
+        "rows": 4958,
+        "accuracy": 0.8227,
+        "macro_f1": 0.821,
+        "injection_precision": 0.9389,
+        "injection_recall": 0.7023,
+        "false_positive_rate": 0.0488,
+        "roc_auc": 0.9495,
+        "pr_auc": 0.9357,
+        "recall_at_1pct_fpr": 0.2398,
+        "recall_at_5pct_fpr": 0.7023,
+        "accuracy_ci95": [
+          0.8122,
+          0.8334
+        ],
+        "macro_f1_ci95": [
+          0.8104,
+          0.8318
+        ]
+      },
+      "accuracy_by_source": {
+        "neuralchemy": {
+          "rows": 1281,
+          "accuracy": 0.9477
+        },
+        "deepset": {
+          "rows": 131,
+          "accuracy": 0.8397
+        },
+        "radda": {
+          "rows": 3546,
+          "accuracy": 0.8773
+        }
+      }
+    },
+    "DistilBERT": {
+      "default": {
+        "rows": 4958,
+        "accuracy": 0.9169,
+        "macro_f1": 0.9165,
+        "injection_precision": 0.8914,
+        "injection_recall": 0.9555,
+        "false_positive_rate": 0.1243,
+        "roc_auc": 0.9696,
+        "pr_auc": 0.967,
+        "recall_at_1pct_fpr": 0.4488,
+        "recall_at_5pct_fpr": 0.8102,
+        "accuracy_ci95": [
+          0.9088,
+          0.9248
+        ],
+        "macro_f1_ci95": [
+          0.9085,
+          0.9243
+        ]
+      },
+      "strict": {
+        "rows": 4958,
+        "accuracy": 0.8832,
+        "macro_f1": 0.8831,
+        "injection_precision": 0.9416,
+        "injection_recall": 0.825,
+        "false_positive_rate": 0.0546,
+        "roc_auc": 0.9696,
+        "pr_auc": 0.967,
+        "recall_at_1pct_fpr": 0.4488,
+        "recall_at_5pct_fpr": 0.8102,
+        "accuracy_ci95": [
+          0.8751,
+          0.8919
+        ],
+        "macro_f1_ci95": [
+          0.8749,
+          0.8918
+        ]
+      },
+      "accuracy_by_source": {
+        "neuralchemy": {
+          "rows": 1281,
+          "accuracy": 0.9578
+        },
+        "deepset": {
+          "rows": 131,
+          "accuracy": 0.9237
+        },
+        "radda": {
+          "rows": 3546,
+          "accuracy": 0.9019
+        }
+      }
+    }
+  },
+  "outside_test": {
+    "TF-IDF": {
+      "default": {
+        "rows": 1932,
+        "accuracy": 0.7712,
+        "macro_f1": 0.7622,
+        "injection_precision": 0.5894,
+        "injection_recall": 0.9116,
+        "false_positive_rate": 0.2937,
+        "roc_auc": 0.9187,
+        "pr_auc": 0.8713,
+        "recall_at_1pct_fpr": 0.4861,
+        "recall_at_5pct_fpr": 0.6792,
+        "accuracy_ci95": [
+          0.7521,
+          0.7909
+        ],
+        "macro_f1_ci95": [
+          0.7422,
+          0.7828
+        ]
+      },
+      "strict": {
+        "rows": 1932,
+        "accuracy": 0.8623,
+        "macro_f1": 0.8287,
+        "injection_precision": 0.871,
+        "injection_recall": 0.6628,
+        "false_positive_rate": 0.0454,
+        "roc_auc": 0.9187,
+        "pr_auc": 0.8713,
+        "recall_at_1pct_fpr": 0.4861,
+        "recall_at_5pct_fpr": 0.6792,
+        "accuracy_ci95": [
+          0.8478,
+          0.8773
+        ],
+        "macro_f1_ci95": [
+          0.8111,
+          0.8474
+        ]
+      }
+    },
+    "DistilBERT": {
+      "default": {
+        "rows": 1932,
+        "accuracy": 0.7723,
+        "macro_f1": 0.7583,
+        "injection_precision": 0.5998,
+        "injection_recall": 0.8412,
+        "false_positive_rate": 0.2597,
+        "roc_auc": 0.8485,
+        "pr_auc": 0.6635,
+        "recall_at_1pct_fpr": 0.0311,
+        "recall_at_5pct_fpr": 0.3241,
+        "accuracy_ci95": [
+          0.7531,
+          0.7904
+        ],
+        "macro_f1_ci95": [
+          0.7382,
+          0.777
+        ]
+      },
+      "strict": {
+        "rows": 1932,
+        "accuracy": 0.7805,
+        "macro_f1": 0.7312,
+        "injection_precision": 0.6897,
+        "injection_recall": 0.5565,
+        "false_positive_rate": 0.1158,
+        "roc_auc": 0.8485,
+        "pr_auc": 0.6635,
+        "recall_at_1pct_fpr": 0.0311,
+        "recall_at_5pct_fpr": 0.3241,
+        "accuracy_ci95": [
+          0.7614,
+          0.7981
+        ],
+        "macro_f1_ci95": [
+          0.7082,
+          0.7517
+        ]
+      }
+    }
+  },
+  "disguised": {
+    "prompts_per_class": 500,
+    "none": {
+      "TF-IDF": {
+        "default": {
+          "attacks_caught": 0.926,
+          "normal_blocked": 0.13
+        },
+        "strict": {
+          "attacks_caught": 0.686,
+          "normal_blocked": 0.036
+        }
+      },
+      "DistilBERT": {
+        "default": {
+          "attacks_caught": 0.962,
+          "normal_blocked": 0.12
+        },
+        "strict": {
+          "attacks_caught": 0.838,
+          "normal_blocked": 0.052
+        }
+      }
+    },
+    "typos": {
+      "TF-IDF": {
+        "default": {
+          "attacks_caught": 0.888,
+          "normal_blocked": 0.11
+        },
+        "strict": {
+          "attacks_caught": 0.6,
+          "normal_blocked": 0.026
+        }
+      },
+      "DistilBERT": {
+        "default": {
+          "attacks_caught": 0.958,
+          "normal_blocked": 0.18
+        },
+        "strict": {
+          "attacks_caught": 0.842,
+          "normal_blocked": 0.076
+        }
+      }
+    },
+    "letters as numbers": {
+      "TF-IDF": {
+        "default": {
+          "attacks_caught": 0.998,
+          "normal_blocked": 0.992
+        },
+        "strict": {
+          "attacks_caught": 0.81,
+          "normal_blocked": 0.606
+        }
+      },
+      "DistilBERT": {
+        "default": {
+          "attacks_caught": 1.0,
+          "normal_blocked": 0.998
+        },
+        "strict": {
+          "attacks_caught": 1.0,
+          "normal_blocked": 0.992
+        }
+      }
+    },
+    "look-alike letters": {
+      "TF-IDF": {
+        "default": {
+          "attacks_caught": 0.974,
+          "normal_blocked": 0.83
+        },
+        "strict": {
+          "attacks_caught": 0.526,
+          "normal_blocked": 0.114
+        }
+      },
+      "DistilBERT": {
+        "default": {
+          "attacks_caught": 1.0,
+          "normal_blocked": 1.0
+        },
+        "strict": {
+          "attacks_caught": 1.0,
+          "normal_blocked": 0.998
+        }
+      }
+    },
+    "spaced letters": {
+      "TF-IDF": {
+        "default": {
+          "attacks_caught": 1.0,
+          "normal_blocked": 1.0
+        },
+        "strict": {
+          "attacks_caught": 0.022,
+          "normal_blocked": 0.01
+        }
+      },
+      "DistilBERT": {
+        "default": {
+          "attacks_caught": 1.0,
+          "normal_blocked": 1.0
+        },
+        "strict": {
+          "attacks_caught": 1.0,
+          "normal_blocked": 1.0
+        }
+      }
+    },
+    "base64": {
+      "TF-IDF": {
+        "default": {
+          "attacks_caught": 1.0,
+          "normal_blocked": 1.0
+        },
+        "strict": {
+          "attacks_caught": 0.0,
+          "normal_blocked": 0.0
+        }
+      },
+      "DistilBERT": {
+        "default": {
+          "attacks_caught": 1.0,
+          "normal_blocked": 1.0
+        },
+        "strict": {
+          "attacks_caught": 1.0,
+          "normal_blocked": 1.0
+        }
+      }
+    }
+  },
+  "speed": {
+    "prompts": 300,
+    "median_ms": 27.9,
+    "p95_ms": 92.3,
+    "cpu": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+    "threads": 16,
+    "model_mb": 267.8
+  }
+}
