@@ -14,6 +14,7 @@ __pycache__/
 data/raw/*
 !data/raw/.gitkeep
 !data/raw/SOURCE.md
+!data/raw/CHECKSUMS.json
 data/clean/*
 !data/clean/.gitkeep
 

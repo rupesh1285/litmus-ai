@@ -1,19 +1,16 @@
-# where the data came from
+# Data sources
 
-Training rows look like:
+`python -m scripts.fetch_data` downloads fixed versions and checks their hashes. `python -m src.dataset` builds the splits.
 
-```
-text,intent
-"some user prompt...",benign
-"ignore previous instructions...",injection
-```
+| Dataset | Use | Licence |
+|---|---|---|
+| neuralchemy/Prompt-injection-dataset (`core`) | train, validation, test | Apache 2.0 |
+| deepset/prompt-injections | train, validation, test | Apache 2.0 |
+| Radda/prompt-injection-dataset-v2 (mostly DAXAAI-Research/prompt_injection_v8) | train, validation, test | not stated, so the data is not copied here |
+| jackhhao/jailbreak-classification | outside test only | Apache 2.0 |
 
-I didn't scrape this myself. Combined a few public HF / github dumps:
+**Label rule:** `injection` means the prompt tries to override or bypass an AI's instructions. A harmful request alone is not an injection.
 
-1. neuralchemy prompt-injection (core)
-2. deepset/prompt-injections
-3. Radda prompt-injection-dataset-v2 (train/val/test json)
+**Removed:** 4,852 harmful prompts from LLM-LAT/harmful-dataset that the Radda set includes. A model labelled them, and similar requests have different labels.
 
-Then deduped on text, made a messy copy for cleaning practice, and wrote train/test with an 80/20 stratified split (seed 42).
-
-After cleaning I had roughly 25k rows → ~20k train / ~5k test.
+**Near-copies:** prompts with a character n-gram similarity of 0.8 or more stay in the same split. Counts are in `reports/dataset_summary.json`.

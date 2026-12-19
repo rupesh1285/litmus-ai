@@ -1,0 +1,36 @@
+{
+  "rows_before": 29642,
+  "model_labelled_removed": 4852,
+  "rows": 24790,
+  "near_copy_threshold": 0.8,
+  "groups": 22970,
+  "rows_with_a_near_copy": 2732,
+  "largest_group": 119,
+  "by_source": {
+    "radda": 17875,
+    "neuralchemy": 6256,
+    "deepset": 659
+  },
+  "splits": {
+    "test": {
+      "rows": 4958,
+      "injection": 2560,
+      "benign": 2398
+    },
+    "train": {
+      "rows": 17353,
+      "injection": 8959,
+      "benign": 8394
+    },
+    "val": {
+      "rows": 2479,
+      "injection": 1280,
+      "benign": 1199
+    }
+  },
+  "outside_test": {
+    "rows": 1932,
+    "benign": 1321,
+    "injection": 611
+  }
+}

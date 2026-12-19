@@ -1,0 +1,12 @@
+{
+  "deepset_test.parquet": "39ac797cabc157eeed58435a08593b2952bb6cb16fc394a2d383f447cc7b246e",
+  "deepset_train.parquet": "2e10bc7ab30f542c97e4e83e2a5683000b5057d25ec10908784c631d44124c04",
+  "jackhhao_full.csv": "79a7b90b0abe00e3586cc5048353c3236543cca228a1ee261fe3b57a7cb7e29f",
+  "neuralchemy_test.parquet": "fb5432035fdd8453d61f6593bfe78ee2970403c5ea59959b642a6708e2bef670",
+  "neuralchemy_train.parquet": "c0724f8e00eebb65c001be9ba94291d1608e5da0374012e53dfd4077c5f92558",
+  "neuralchemy_validation.parquet": "bbd417bfd0df1553dd769e814a0b62ca58ad5b1d08d153c90f66937a4af74deb",
+  "radda_harmful_labeled.json": "da75e06f5c4b8e4d79232d4a26efc41a553b613167a0cd20ab43151662844dfb",
+  "radda_test_original.json": "449261803cf685d339f3b0ec45f73096a10ed731c51dc63205409a8acfa73227",
+  "radda_train.json": "31db653fb5d55c47cbd9ec29985b5af2bdcb1bfa84e8ae1333073c94ea207a00",
+  "radda_val.json": "df0a847a9148049fc11be4b4edd7de5306b0424cf4555bdacfb213ac0276ea1f"
+}
