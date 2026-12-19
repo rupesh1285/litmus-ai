@@ -80,12 +80,13 @@ Stacking was dropped: its gain of 0.1 points is within the margin of error (95% 
 | `src/baselines.py`, `src/train_transformer.py` | TF-IDF and MiniLM baselines, DistilBERT training |
 | `src/compare.py` | Model and threshold choice on validation data |
 | `src/evaluate_final.py`, `src/evaluate_v2.py` | Final measurements of the first and final version |
+| `src/export_web.py`, `docs/` | 8-bit export and the browser demo |
 | `reports/` | Every result as JSON |
 | `tests/` | Checks for the splits and the measurements |
 
 ## Run it again
 
-Needs Python 3.12. Training took about an hour on a 16-thread laptop CPU. The trained DistilBERT weights are not in the repository.
+Needs Python 3.12. Training took about an hour on a 16-thread laptop CPU. The full-size DistilBERT weights are not in the repository; the 8-bit copy is in `docs/model/`.
 
 ```powershell
 python -m venv .venv
